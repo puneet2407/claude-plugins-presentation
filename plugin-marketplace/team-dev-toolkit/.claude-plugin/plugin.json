@@ -1,0 +1,8 @@
+{
+  "name": "team-dev-toolkit",
+  "description": "Team skills for code review, debugging, and release notes, plus a reviewer subagent and a post-edit formatter hook.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Demo Team"
+  }
+}

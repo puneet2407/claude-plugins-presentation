@@ -1,0 +1,8 @@
+# Generated / machine-local artifacts — not for publishing
+# repo/orders-demo is rebuilt by scripts/build-repo.sh (it has its own .git)
+repo/orders-demo/
+# slides/.venv is recreated automatically by slides/build-slides.py
+slides/.venv/
+node_modules/
+.DS_Store
+*.log

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claude Plugins — Command Cheat Sheet</title>
+<style>
+  body { font: 13px/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+         color: #1c1c22; margin: 0; padding: 28px 34px; }
+  h1 { font-size: 20px; margin: 0 0 2px; }
+  .sub { color: #666; font-size: 12px; margin-bottom: 14px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em;
+       color: #8a5a00; border-bottom: 1px solid #ddd; padding-bottom: 3px;
+       margin: 14px 0 6px; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 3px 8px 3px 0; vertical-align: top; }
+  td.cmd { white-space: nowrap; font-family: "SF Mono", Menlo, Consolas, monospace;
+           font-size: 12px; background: #f4f4f8; padding: 2px 7px;
+           border-radius: 4px; }
+  td.what { color: #333; }
+  .cols { column-count: 2; column-gap: 28px; }
+  .cols h2 { break-after: avoid; }
+  .cols table { break-inside: avoid; }
+  @media print { body { padding: 0; } }
+</style>
+</head>
+<body>
+<h1>Claude Plugins — Command Cheat Sheet</h1>
+<div class="sub">Session commands · verified against code.claude.com/docs/en/plugins (2026-11-28)</div>
+<div class="cols">
+<h2>Marketplaces</h2>
+<table>
+  <tr><td class="cmd">/plugin</td><td class="what">Open the plugin panel (Discover / Installed / Marketplaces / Errors tabs)</td></tr>
+  <tr><td class="cmd">/plugin marketplace add &lt;src&gt;</td><td class="what">Add a marketplace: ./path, owner/repo, git URL, or https://…/marketplace.json</td></tr>
+  <tr><td class="cmd">/plugin marketplace list</td><td class="what">List registered marketplaces and their sources</td></tr>
+  <tr><td class="cmd">/plugin marketplace remove &lt;name&gt;</td><td class="what">Remove a marketplace</td></tr>
+  <tr><td class="cmd">/plugin market …</td><td class="what">Shorter alias for /plugin marketplace</td></tr>
+</table>
+
+<h2>Install &amp; manage</h2>
+<table>
+  <tr><td class="cmd">/plugin install &lt;name&gt;@&lt;mkt&gt;</td><td class="what">Install a plugin (opens details; pick user / project / local scope)</td></tr>
+  <tr><td class="cmd">/plugin install &lt;name&gt; --marketplace &lt;src&gt;</td><td class="what">Add marketplace and install in one step (v2.1.275+)</td></tr>
+  <tr><td class="cmd">claude plugin install &lt;name&gt;@&lt;mkt&gt;</td><td class="what">Same from the shell; --scope project|local to change scope</td></tr>
+  <tr><td class="cmd">claude plugin enable|disable|uninstall &lt;name&gt;</td><td class="what">Manage an installed plugin from the shell</td></tr>
+  <tr><td class="cmd">claude plugin update &lt;name&gt;@&lt;mkt&gt;</td><td class="what">Update one plugin now</td></tr>
+  <tr><td class="cmd">claude plugin list</td><td class="what">List installed plugins with Version / Scope / Status</td></tr>
+  <tr><td class="cmd">claude plugin details &lt;name&gt;</td><td class="what">Show component inventory and token cost</td></tr>
+</table>
+
+<h2>Development</h2>
+<table>
+  <tr><td class="cmd">claude plugin validate &lt;path&gt;</td><td class="what">Validate a plugin or marketplace dir; --strict fails on warnings</td></tr>
+  <tr><td class="cmd">claude --plugin-dir &lt;path&gt;</td><td class="what">Load a plugin (or folder of plugins) for one session</td></tr>
+  <tr><td class="cmd">claude --plugin-url &lt;https://…zip&gt;</td><td class="what">Load a plugin from a zip URL for one session</td></tr>
+  <tr><td class="cmd">/reload-plugins</td><td class="what">Apply plugin edits made on disk mid-session</td></tr>
+  <tr><td class="cmd">claude plugin init &lt;name&gt;</td><td class="what">Scaffold a skills-directory plugin under ~/.claude/skills/</td></tr>
+  <tr><td class="cmd">/mcp</td><td class="what">Check MCP server status in the session</td></tr>
+</table>
+
+<h2>This kit</h2>
+<table>
+  <tr><td class="cmd">scripts/build-repo.sh</td><td class="what">Rebuild repo/orders-demo with all four branches (FORCE=1 to overwrite)</td></tr>
+  <tr><td class="cmd">scripts/preflight.sh</td><td class="what">Check Node, git, Claude Code, network, repo branch/test state</td></tr>
+  <tr><td class="cmd">scripts/reset.sh</td><td class="what">Restore the demo repo to its starting state</td></tr>
+  <tr><td class="cmd">scripts/verify-all.sh</td><td class="what">Full verification: preflight + plugin validation + slide rebuild</td></tr>
+  <tr><td class="cmd">claude plugin marketplace add ./plugin-marketplace</td><td class="what">Add the local demo marketplace</td></tr>
+  <tr><td class="cmd">claude plugin install team-dev-toolkit@team-dev-marketplace</td><td class="what">Install the demo plugin</td></tr>
+</table>
+
+<h2>Demo prompts</h2>
+<table>
+  <tr><td class="cmd">/team-dev-toolkit:review</td><td class="what">Review feature/discounts vs CLAUDE.md — bugs first, style second</td></tr>
+  <tr><td class="cmd">/team-dev-toolkit:debug</td><td class="what">Diagnose the failing discount test; root cause in two sentences</td></tr>
+  <tr><td class="cmd">/team-dev-toolkit:release-notes</td><td class="what">Summarize history/release merges: Features / Fixes / Chores</td></tr>
+  <tr><td class="cmd">/commit-commands:commit</td><td class="what">Lab: commit with an auto-drafted message (official plugin)</td></tr>
+</table>
+</div>
+</body>
+</html>

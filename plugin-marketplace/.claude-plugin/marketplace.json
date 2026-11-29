@@ -1,0 +1,14 @@
+{
+  "name": "team-dev-marketplace",
+  "description": "Local demo marketplace for the Claude plugins session",
+  "owner": {
+    "name": "Demo Team"
+  },
+  "plugins": [
+    {
+      "name": "team-dev-toolkit",
+      "source": "./team-dev-toolkit",
+      "description": "Review, debug, and release-notes skills, a reviewer agent, and a post-edit formatter hook"
+    }
+  ]
+}
