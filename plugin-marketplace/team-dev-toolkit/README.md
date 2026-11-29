@@ -12,7 +12,7 @@ unit.
 | `debug` | skill | Reproduces a failing test, finds the root cause, explains it in two sentences, proposes the smallest fix |
 | `release-notes` | skill | Summarizes merged changes grouped under Features / Fixes / Chores, each line under 15 words |
 | `reviewer` | subagent | Focused diff reviewer the `review` skill delegates to |
-| post-edit hook | hook | Runs the project's own `lint:fix` or `format` npm script after each Write/Edit; always exits 0 and stays inside the project |
+| post-edit hook | hook | Optionally runs the project's own `lint:fix` or `format` npm script after each Write/Edit; requires explicit opt-in |
 
 ## Install
 
@@ -28,6 +28,15 @@ Or inside a Claude Code session:
 ```text
 /plugin marketplace add ./plugin-marketplace
 /plugin install team-dev-toolkit@team-dev-marketplace
+```
+
+The post-edit hook skips project npm scripts by default because they execute
+repository-controlled code. To enable them, set
+`TEAM_DEV_TOOLKIT_ALLOW_PROJECT_SCRIPTS=1` when launching Claude Code, and only
+do so for projects you trust:
+
+```bash
+TEAM_DEV_TOOLKIT_ALLOW_PROJECT_SCRIPTS=1 claude --plugin-dir ./plugin-marketplace/team-dev-toolkit
 ```
 
 Without a marketplace, for a quick test:

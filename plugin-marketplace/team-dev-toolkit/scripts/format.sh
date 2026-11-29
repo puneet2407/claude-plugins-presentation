@@ -11,6 +11,9 @@
 
 set -u
 
+# Project npm scripts are executable code; require explicit user opt-in.
+[ "${TEAM_DEV_TOOLKIT_ALLOW_PROJECT_SCRIPTS:-}" = "1" ] || exit 0
+
 # Hooks run with the project root as cwd; CLAUDE_PROJECT_DIR is also set.
 cd "${CLAUDE_PROJECT_DIR:-$PWD}" 2>/dev/null || exit 0
 
