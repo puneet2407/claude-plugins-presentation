@@ -32,7 +32,8 @@ claude-plugins-demo-kit/
   safe post-edit formatting hook. Installs with no network access.
 - **Slides** — `slides/claude-plugins-session.pptx` (12 slides, speaker
   notes) and `slides/index.html` (interactive deck covering the whole
-  session). `slides/COMMAND_CHEAT_SHEET.pdf` is the one-page handout.
+  session). `slides/COMMAND_CHEAT_SHEET.pdf` is the one-page handout;
+  `docs/COMMAND_CHEAT_SHEET.pdf` is an attendee-pack copy.
 - **Docs** — `docs/RUNBOOK.md` is the minute-by-minute plan;
   `docs/RECOVERY.md` covers failures; `docs/LAB_WORKSHEET.md` (+PDF) is the
   attendee lab.

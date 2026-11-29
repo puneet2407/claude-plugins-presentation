@@ -70,6 +70,8 @@ identity + timestamps). Ran it; then checked every branch:
   progress bar, hash URLs. Opened structure verified by inspection.
 - `slides/COMMAND_CHEAT_SHEET.pdf` — one page, generated from
   `slides/cheat-sheet.html` via wkhtmltopdf.
+- `docs/COMMAND_CHEAT_SHEET.pdf` — attendee-pack copy of the command
+  cheat sheet.
 
 ### D. docs — written, spot-verified
 
