@@ -1,0 +1,14 @@
+[
+  {"id": "DEV-101", "title": "Add rate limiting to the login endpoint", "status": "To do", "priority": "High", "assignee": null,
+   "description": "Brute-force attempts are hitting /api/login. Limit to 5 attempts per minute per IP and return HTTP 429 with a Retry-After header.",
+   "acceptance": ["6th attempt within a minute returns 429", "Retry-After header is set", "Limit is configurable via env var"]},
+  {"id": "DEV-102", "title": "Fix timezone bug in the weekly report", "status": "In progress", "priority": "Medium", "assignee": "Puneet",
+   "description": "The weekly report groups orders by UTC date, so evening orders in Toronto show up on the next day.",
+   "acceptance": ["Orders are grouped by the store's local date", "Unit test covers an order placed at 11 PM Eastern"]},
+  {"id": "DEV-103", "title": "Write README section on running tests locally", "status": "To do", "priority": "Low", "assignee": null,
+   "description": "New joiners keep asking how to run the integration tests. Document the commands and required services.",
+   "acceptance": ["README has a 'Running tests' section", "Covers unit and integration tests"]},
+  {"id": "DEV-104", "title": "Upgrade the HTTP client library", "status": "Done", "priority": "Medium", "assignee": "Alex",
+   "description": "Move to the latest major version and remove the deprecated retry wrapper.",
+   "acceptance": ["All tests pass", "Deprecated wrapper removed"]}
+]

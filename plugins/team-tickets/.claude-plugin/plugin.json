@@ -1,0 +1,6 @@
+{
+  "name": "team-tickets",
+  "description": "An MCP server that lets Claude look up tickets from a sample team tracker",
+  "version": "0.1.0",
+  "author": { "name": "Puneet Kumar" }
+}

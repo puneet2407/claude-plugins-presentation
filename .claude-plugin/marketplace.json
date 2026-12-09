@@ -1,0 +1,11 @@
+{
+  "name": "team-demo-plugins",
+  "description": "Demo plugins for the 'Exploring Claude Plugins for Developer Productivity' session",
+  "owner": { "name": "Puneet Kumar" },
+  "plugins": [
+    { "name": "team-conventions", "source": "./plugins/team-conventions", "description": "Skills: write PR descriptions, commit messages and standup notes in the team's format" },
+    { "name": "safety-guardrails", "source": "./plugins/safety-guardrails", "description": "Hooks: block risky commands and secret files, and log every file Claude edits" },
+    { "name": "onboarding-buddy", "source": "./plugins/onboarding-buddy", "description": "Agent + skill: a read-only codebase guide that gives new joiners a tour" },
+    { "name": "team-tickets", "source": "./plugins/team-tickets", "description": "MCP server: lets Claude look up tickets from a (sample) team tracker" }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "safety-guardrails",
+  "description": "Block risky shell commands and secret files, and log every file Claude edits",
+  "version": "0.1.0",
+  "author": { "name": "Puneet Kumar" }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "onboarding-buddy",
+  "description": "A read-only codebase guide that gives new joiners a tour of the repository",
+  "version": "0.1.0",
+  "author": { "name": "Puneet Kumar" }
+}
