@@ -477,7 +477,7 @@ to undo. Don't commit.
 
 # Part 8: Hands-on lab (0:55–1:15)
 
-## Slide 23 · Your turn
+## Slide 22 · Your turn
 
 > You've got twenty minutes and three tasks. The worksheet is in
 > `docs/LAB_WORKSHEET.md`.
@@ -512,7 +512,7 @@ At 1:13:
 Skip this if the room has a lot of questions. Running it cuts Q&A to five
 minutes. Short on time? Do only steps 3 and 5.
 
-## Slide 22 · Four demo plugins, one per component
+## Slide 23 · Four demo plugins, one per component
 
 > Before questions, a quick tour of four tiny plugins, one for each kind of
 > component, so you can see each in isolation.
