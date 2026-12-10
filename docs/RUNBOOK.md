@@ -59,8 +59,8 @@ and secret files, none of which the demos touch. You also need `python3`.
 
 - `slides/claude-plugins-session.pptx` (12 slides) or `slides/index.html`.
 - Speaker notes on every slide carry the minute ranges.
-- Interactive deck (26 slides, covers the full session including demos, tour,
-  lab, Q&A and a recovery slide):
+- Interactive deck (27 slides, covers the full session including demos, tour,
+  lab, Q&A, a team FAQ and a recovery slide):
   https://claude.ai/artifact/5vjULo8UcpwN1z8kMr8Bm5
   - Present it from the browser: click-to-reveal steps and the typing
     terminals only run there. PPTX/PDF exports flatten terminals to stills.

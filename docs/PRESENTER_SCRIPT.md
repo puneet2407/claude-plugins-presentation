@@ -603,7 +603,51 @@ consistently; people still make the judgment calls."
 
 Ten questions with fuller answers are in `docs/QA.md`.
 
-## Slide 26 · Wrap-up
+## Slide 25 · Team FAQ (optional)
+
+Show this when the questions turn to adopting plugins as a team, or skip it
+if time is short. The cards appear on arrival; click once per card for its
+answer.
+
+> These are the questions I'd expect from us once we talk about actually
+> adopting this.
+
+[CLICK] **Rollout**
+
+> Committing plugins to the repo suggests them; each of us still installs
+> once per clone. If we want it automatic, an admin can force-install.
+
+[CLICK] **Governance**
+
+> Admins can allowlist or block marketplaces and force-enable plugins
+> through managed settings.
+
+[CLICK] **Data**
+
+> On Team, Enterprise and API plans our code isn't used for training unless
+> the org opts in. It still goes to the model, like any session.
+
+[CLICK] **Secrets**
+
+> A plugin asks for tokens through `userConfig` marked sensitive, and
+> they're kept in the system credential store, not in the repo.
+
+[CLICK] **Updates**
+
+> If a plugin sets a version, everyone stays on it until it's bumped. Our
+> own marketplace won't auto-update unless we turn that on.
+
+[CLICK] **Reliability**
+
+> The wording changes between runs, but the skill fixes the structure.
+> Anything that must always happen goes in a hook.
+
+> The full answers, with sources, are in `docs/TEAM_FAQ.md`.
+
+[IF] Asked something not on the card: "I'll check and add it to the team
+FAQ." Don't guess setting names live.
+
+## Slide 27 · Wrap-up
 
 > To wrap up. Start with one skill, and add hooks and MCP when you've proved
 > you need them. Review before you install, because plugins run as you. And
@@ -620,7 +664,7 @@ Ten questions with fuller answers are in `docs/QA.md`.
 
 ---
 
-## Slide 25 · Recovery (presenter only)
+## Slide 26 · Recovery (presenter only)
 
 Jump here only if something breaks. Say:
 
