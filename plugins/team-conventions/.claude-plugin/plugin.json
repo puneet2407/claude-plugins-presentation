@@ -1,0 +1,6 @@
+{
+  "name": "team-conventions",
+  "description": "Write PR descriptions, commit messages and standup notes in the team's format",
+  "version": "0.1.0",
+  "author": { "name": "Puneet Kumar" }
+}
