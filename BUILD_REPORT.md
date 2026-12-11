@@ -2,6 +2,12 @@
 
 Built 2026-11-28 on macOS (Darwin 25.6.0), Node v22.20.0, Claude Code 2.1.332.
 
+> **Outdated (noted 2026-12-11).** This report records the original
+> 2026-11-28 build and hasn't been updated since. It doesn't cover the four
+> demo plugins (`plugins/`, `DEMO_PLUGINS.md`), the interactive 27-slide
+> deck, `docs/PRESENTER_SCRIPT.md`, `docs/TEAM_FAQ.md`, or the cheat sheet's
+> team FAQ section. For the current state of the kit, see `README.md`.
+
 ## Plan (written before building)
 
 - Verified plugin docs first (`docs/SOURCES.md`), then built in order:
