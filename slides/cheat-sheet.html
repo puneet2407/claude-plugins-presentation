@@ -7,17 +7,22 @@
   body { font: 13px/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
          color: #1c1c22; margin: 0; padding: 28px 34px; }
   h1 { font-size: 20px; margin: 0 0 2px; }
-  .sub { color: #666; font-size: 12px; margin-bottom: 14px; }
+  .sub { color: #666; font-size: 12px; margin-bottom: 8px; }
   h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em;
        color: #8a5a00; border-bottom: 1px solid #ddd; padding-bottom: 3px;
-       margin: 14px 0 6px; }
+       margin: 10px 0 4px; }
   table { width: 100%; border-collapse: collapse; }
-  td { padding: 3px 8px 3px 0; vertical-align: top; }
+  td { padding: 2px 8px 2px 0; vertical-align: top; }
   td.cmd { white-space: nowrap; font-family: "SF Mono", Menlo, Consolas, monospace;
            font-size: 12px; background: #f4f4f8; padding: 2px 7px;
            border-radius: 4px; }
   td.what { color: #333; }
   .cols { column-count: 2; column-gap: 28px; }
+  td.q { font-weight: 600; width: 34%; padding-right: 10px; }
+  td.q, td.a { padding-top: 2px; padding-bottom: 2px; border-top: 1px solid #eee; }
+  code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 11.5px;
+         background: #f4f4f8; padding: 0 4px; border-radius: 3px; }
+  .more { color: #666; font-size: 12px; margin: 4px 0 0; }
   .cols h2 { break-after: avoid; }
   .cols table { break-inside: avoid; }
   @media print { body { padding: 0; } }
@@ -25,7 +30,7 @@
 </head>
 <body>
 <h1>Claude Plugins — Command Cheat Sheet</h1>
-<div class="sub">Session commands · verified against code.claude.com/docs/en/plugins (2026-11-28)</div>
+<div class="sub">Session commands · verified against code.claude.com/docs/en/plugins (2026-11-28; team FAQ 2026-12-10)</div>
 <div class="cols">
 <h2>Marketplaces</h2>
 <table>
@@ -74,6 +79,18 @@
   <tr><td class="cmd">/team-dev-toolkit:release-notes</td><td class="what">Summarize history/release merges: Features / Fixes / Chores</td></tr>
   <tr><td class="cmd">/commit-commands:commit</td><td class="what">Lab: commit with an auto-drafted message (official plugin)</td></tr>
 </table>
+
+<h2>Team FAQ</h2>
+<table>
+  <tr><td class="q">Commit plugins to the repo: does everyone get them?</td><td class="a">The repo suggests them; each teammate installs once per clone (<code>--scope project</code>). Admins can force-install via managed settings.</td></tr>
+  <tr><td class="q">Can admins control which plugins we use?</td><td class="a">Yes: <code>strictKnownMarketplaces</code> (allowlist), <code>blockedMarketplaces</code>, <code>enabledPlugins</code>, <code>allowManagedHooksOnly</code>.</td></tr>
+  <tr><td class="q">Is our code used for training?</td><td class="a">Not on Team, Enterprise or API plans unless the org opts in. Code still goes to the model, as in any session.</td></tr>
+  <tr><td class="q">How does a plugin get a token safely?</td><td class="a"><code>userConfig</code> with <code>sensitive: true</code>: asked once, kept in the system credential store.</td></tr>
+  <tr><td class="q">How do updates work?</td><td class="a">Set <code>version</code> and users stay on it until bumped; omit it to follow commits. Pin with <code>owner/repo#v1.2.0</code>. Own marketplaces don't auto-update by default.</td></tr>
+  <tr><td class="q">Turn a user-scope plugin off in one repo?</td><td class="a"><code>"name@mkt": false</code> in <code>.claude/settings.local.json</code>, or "Disable for me" in <code>/plugin</code>.</td></tr>
+  <tr><td class="q">Different answer each run?</td><td class="a">Wording varies; the skill fixes the structure. Rules that must always hold go in hooks.</td></tr>
+</table>
+<p class="more">Full answers and sources: docs/TEAM_FAQ.md · basics: docs/QA.md</p>
 </div>
 </body>
 </html>
