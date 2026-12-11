@@ -13,17 +13,17 @@ Requirements: Claude Code and `python3` on your PATH (the hooks and the MCP serv
 
 ## Install
 
-From GitHub (this branch):
+From GitHub:
 
 ```bash
-claude plugin marketplace add puneet2407/claude-plugins-presentation#demo-plugins
+claude plugin marketplace add puneet2407/claude-plugins-presentation
 claude plugin install team-conventions@team-demo-plugins
 claude plugin install safety-guardrails@team-demo-plugins
 claude plugin install onboarding-buddy@team-demo-plugins
 claude plugin install team-tickets@team-demo-plugins
 ```
 
-Or inside a session: `/plugin marketplace add puneet2407/claude-plugins-presentation#demo-plugins`, then install from the Discover tab. From a local clone, use `./claude-plugins-presentation` instead.
+Or inside a session: `/plugin marketplace add puneet2407/claude-plugins-presentation`, then install from the Discover tab. From a local clone, use `./claude-plugins-presentation` instead.
 
 To load just one plugin for one session without installing: `claude --plugin-dir ./plugins/safety-guardrails` from the repo root.
 
