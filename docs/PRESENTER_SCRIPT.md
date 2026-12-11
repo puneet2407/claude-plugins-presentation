@@ -21,7 +21,16 @@ its 20 minutes with a little slack.
 
 [DO] Run `./scripts/preflight.sh` from the kit root. All checks should pass.
 [DO] Check `claude plugin list` shows `team-dev-toolkit` and, if you plan the
-tour, the four demo plugins.
+tour, the four demo plugins. If the demo plugins are missing, install them
+from the kit root (local, so no venue Wi-Fi needed):
+
+```bash
+claude plugin marketplace add .
+claude plugin install team-conventions@team-demo-plugins
+claude plugin install safety-guardrails@team-demo-plugins
+claude plugin install onboarding-buddy@team-demo-plugins
+claude plugin install team-tickets@team-demo-plugins
+```
 [DO] Open the deck in the browser, full screen, on slide 1. Open a terminal
 in `repo/orders-demo` on branch `feature/discounts` with a clean `git status`.
 [DO] Make the terminal font large enough to read from the back row.
@@ -568,6 +577,13 @@ staged".
 [IF] DEV-101 comes up: it needs a login endpoint orders-demo doesn't have,
 which is why we use DEV-103.
 
+If people want to try these later:
+
+> All four are on GitHub. Add the marketplace with
+> `claude plugin marketplace add puneet2407/claude-plugins-presentation`,
+> then install any of them as `<name>@team-demo-plugins`. The commands are
+> in `DEMO_PLUGINS.md`.
+
 ---
 
 # Part 10: Q&A and close (1:25–1:30, or 1:15–1:30 without the tour)
@@ -679,6 +695,7 @@ Jump here only if something breaks. Say:
 | Output has the wrong structure | Re-prompt narrowly, then play the recorded video |
 | `.env` read not blocked (tour) | Check safety-guardrails is enabled and `python3` is on PATH |
 | tickets server missing in `/mcp` | Check `python3` is on PATH, then `/reload-plugins` |
+| Demo plugin not installed (tour) | From the kit root: `claude plugin marketplace add .`, then `claude plugin install <name>@team-demo-plugins` |
 
 Worst case, walk the slides and open the plugin files in the editor:
 
